@@ -1,0 +1,7 @@
+<div *ngIf="errorMessage" style="color:red">{{ errorMessage }}</div>
+
+<input type="text" [(ngModel)]="slotNumber" placeholder="Slot Number">
+<br><br>
+<input type="text" [(ngModel)]="vehicleNumber" placeholder="Vehicle Number">
+<br><br>
+<button (click)="addParking()">Add Parking</button>

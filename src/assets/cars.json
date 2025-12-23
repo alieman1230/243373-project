@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Toyota Corolla", "model": "2020", "color": "White" },
+  { "id": 2, "name": "Honda Civic", "model": "2019", "color": "Black" },
+  { "id": 3, "name": "Suzuki Swift", "model": "2021", "color": "Red" }
+]

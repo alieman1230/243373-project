@@ -1,0 +1,24 @@
+<h3>Parking Slots</h3>
+<table border="1" cellpadding="5">
+  <tr><th>Slot Number</th><th>Vehicle Number</th></tr>
+  <tr *ngFor="let slot of parkingService.getAll()">
+    <td>{{ slot.slotNumber }}</td>
+    <td>{{ slot.vehicleNumber }}</td>
+  </tr>
+</table>
+
+<h3>Fetched Cars from API</h3>
+<div *ngIf="loading">Loading cars...</div>
+<div *ngIf="error" style="color:red">{{ error }}</div>
+
+<table *ngIf="!loading && !error && cars.length > 0" border="1" cellpadding="5">
+  <tr>
+    <th>ID</th><th>Name</th><th>Model</th><th>Color</th>
+  </tr>
+  <tr *ngFor="let car of cars">
+    <td>{{ car.id }}</td>
+    <td>{{ car.name }}</td>
+    <td>{{ car.model }}</td>
+    <td>{{ car.color }}</td>
+  </tr>
+</table>
